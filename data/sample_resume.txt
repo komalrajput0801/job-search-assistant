@@ -1,0 +1,25 @@
+Software Engineer
+
+Professional Summary
+
+Software Engineer with 4 years of experience in backend development and data engineering.
+
+Technical Skills
+- Python
+- PostgreSQL
+- Apache Solr
+- Flask
+- REST APIs
+- Apache Airflow
+- SQL
+Professional Experience
+
+ABC Technologies | Software Engineer | 2022–Present
+- Developed backend services using Python and Flask.
+- Designed and optimized PostgreSQL queries for large datasets.
+- Worked on Apache Solr indexing and search optimization.
+- Built and maintained ETL pipelines using Apache Airflow.
+- Developed REST APIs for internal applications.
+Education
+
+Bachelor of Technology in Computer Science.
