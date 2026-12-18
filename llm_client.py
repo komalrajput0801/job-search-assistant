@@ -93,7 +93,6 @@ class LLMClient:
         kwargs: dict[str, Any] = {}
         if temperature is not None:
             kwargs["temperature"] = temperature
-
         response = self.client.chat.completions.parse(
             model=model or self.model,
             messages=self._messages(system, user),

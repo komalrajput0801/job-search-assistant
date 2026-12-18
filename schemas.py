@@ -1,11 +1,15 @@
 from pydantic import BaseModel, StrictFloat
 from typing import Optional
 
+class ExperienceArea(BaseModel):
+    area: str
+    evidence: str
+
 class CandidateProfile(BaseModel):
     total_experience: StrictFloat
     current_role: Optional[str] = None
     skills: list[str] | None
-    experience_areas: list[str]
+    experience_areas: list[ExperienceArea]
     education: Optional[str] = None
 
 
@@ -42,3 +46,17 @@ class CandidateProfile(BaseModel):
 #     })
 # except Exception as e:
 #     print(e)
+
+# 4. Missing nested field
+# CandidateProfile.model_validate({
+#     "total_experience": 4.0,
+#     "current_role": "Software Engineer",
+#     "skills": ["Python", "PostgreSQL"],
+#     "experience_areas": [
+#         {
+#             "area": "Backend Development"
+#             # evidence is missing
+#         }
+#     ],
+#     "education": "B.Tech Computer Science"
+# })
